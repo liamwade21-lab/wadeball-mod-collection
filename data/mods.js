@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.3.0",
-    released: "2026-11-26",
+    version: "1.3.1",
+    released: "2026-11-30",
     pitch: "SpaceEngine rewritten from the ground up in Rust: start on Earth's ground with Garry's Mod-style props, physics and weapons, skate it as a Skate 3 skater, board Elite Dangerous's Sidewinder, then fly off to the whole universe.",
     accent: "#8b6cff",
     unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts or Frontier Developments. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.3.0/Sandbox-Engine-1.3.0-windows.zip", label: "Sandbox-Engine-1.3.0-windows.zip", size: "823.7 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.3.1/Sandbox-Engine-1.3.1-windows.zip", label: "Sandbox-Engine-1.3.1-windows.zip", size: "823.7 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -201,6 +201,11 @@ window.MODS = [
     credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player.",
 
     changelog: [
+      { version: "1.3.1", date: "2026-11-30", notes: [
+        "Fixed: the Sidewinder flew much slower on planets with thick air (a Venus-like world held it to a crawl). It now reaches the same speed on every planet as it does on Earth.",
+        "New: a guide to adding your own mod comes with the game (assets/mods/README.md in the download), with pointers into the source code.",
+        "Behind the scenes: a tidy-up of the code, with nothing changed in play."
+      ]},
       { version: "1.3.0", date: "2026-11-26", notes: [
         "New: the Faulcon DeLacy Sidewinder mod. Spawn Elite Dangerous's starter ship from the Mods tab of the Q menu, walk up to it and press E to climb in, then fly it by Elite's own rules with Elite's default keys: thrusters and flight assist, boost, power pips, heat, shields, lasers, supercruise, the glide down to a planet and hyperspace jumps to other stars.",
         "The ship is Elite's own: its hull, cockpit, landing gear, lights, pilot's chair and sounds, and Elite's cockpit screens (the flight HUD, the four panels, the scanner and the FSS screen).",

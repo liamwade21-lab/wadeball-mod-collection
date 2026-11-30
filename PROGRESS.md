@@ -1,6 +1,12 @@
 # Progress
 
-## Now (2026-11-26)
+## Now (2026-11-30)
+- Pushed 2026-11-30 (Liam asked for it: "commit the update to github and upload the game to my wadeball mod collection
+  website"): Sandbox Engine 1.3.1. The entry in `data/mods.js` points at the GitHub Release v1.3.1 zip (823.7 MB) with
+  the new version, date and changelog (the Sidewinder as fast on every planet as on Earth; a guide to adding a mod in
+  the download; a tidy-up). Nothing else on the page changed: same features, pictures and credits.
+
+## Earlier (2026-11-26)
 - Pushed 2026-11-26 (Liam asked for it in the task itself: "clean workspace and carry on with uploading to website"):
   Sandbox Engine 1.3.0. The entry in `data/mods.js` points at the GitHub Release v1.3.0 zip (823.7 MB), with a ninth
   feature card (Elite's Sidewinder mod, so the grid is full), two new gallery pictures from a test run of the released
