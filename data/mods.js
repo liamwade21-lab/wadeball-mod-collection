@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.3.1",
-    released: "2026-11-30",
+    version: "1.4.0",
+    released: "2026-12-01",
     pitch: "SpaceEngine rewritten from the ground up in Rust: start on Earth's ground with Garry's Mod-style props, physics and weapons, skate it as a Skate 3 skater, board Elite Dangerous's Sidewinder, then fly off to the whole universe.",
     accent: "#8b6cff",
     unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts or Frontier Developments. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.3.1/Sandbox-Engine-1.3.1-windows.zip", label: "Sandbox-Engine-1.3.1-windows.zip", size: "823.7 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.4.0/Sandbox-Engine-1.4.0-windows.zip", label: "Sandbox-Engine-1.4.0-windows.zip", size: "823.7 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -198,9 +198,15 @@ window.MODS = [
       { image: "games/sandbox-engine/media/city-lights.jpg",       caption: "City lights on the night side" }
     ],
 
-    credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player.",
+    credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player.",
 
     changelog: [
+      { version: "1.4.0", date: "2026-12-01", notes: [
+        "Omni-Man mod: his idle, walk, run and sprint are now Garry's Mod's own player animations, in all eight directions, blended smoothly by his speed and the way he moves, with his planted foot kept still on the ground (and no more stiff neck).",
+        "Omni-Man mod: a faster run (Shift+W, 9 m/s, and a 15 m/s sprint) and a polished super run (Shift held and W twice): up to 550 m/s in about 3 seconds, steered with the mouse in smooth turns, leaning into the speed, stopping in under 2 seconds, and running over the sea.",
+        "Omni-Man mod: past the speed of sound on foot you get the same sonic boom as in flight, a ring of dust, dust kicked up behind his feet (spray over the sea), and fast flight's roar, shake, speed lines and wider view.",
+        "Omni-Man mod: smoother take-offs. Space during a super run takes off at once into fast flight at that speed; Space on a plain run rises into flight instead of dipping back to the ground. The on-screen keys moved to the bottom left corner."
+      ]},
       { version: "1.3.1", date: "2026-11-30", notes: [
         "Fixed: the Sidewinder flew much slower on planets with thick air (a Venus-like world held it to a crawl). It now reaches the same speed on every planet as it does on Earth.",
         "New: a guide to adding your own mod comes with the game (assets/mods/README.md in the download), with pointers into the source code.",
