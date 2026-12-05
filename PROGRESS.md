@@ -1,6 +1,11 @@
 # Progress
 
-## Now (2026-12-01)
+## Now (2026-12-04)
+- Pushed 2026-12-04 (Liam asked for it: "Yes, ship 1.4.1"): Sandbox Engine 1.4.1. The entry in `data/mods.js` points
+  at the GitHub Release v1.4.1 zip (823.7 MB) with the new version, date and changelog (the Omni-Man mod: flying up
+  with his arm out he points where he goes; his arm only comes out past 31 km/s). Nothing else on the page changed.
+
+## Earlier (2026-12-01)
 - Pushed 2026-12-01 (Liam asked for it: "update my wadeball mod collection website with the game update and push to
   github"): Sandbox Engine 1.4.0. The entry in `data/mods.js` points at the GitHub Release v1.4.0 zip (823.7 MB) with
   the new version, date and changelog (the Omni-Man mod: Garry's Mod's walk and run animations, a faster run, a super
