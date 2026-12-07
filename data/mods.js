@@ -202,10 +202,7 @@ window.MODS = [
 
     changelog: [
       { version: "1.5.0", date: "2026-12-07", notes: [
-        "New: Universe Sandbox's collisions. In free flight (V) a Universe Sandbox button opens a small panel: pick a rock (10 km up to Earth's size, in rock, iron or ice), a star, a white dwarf, a neutron star or a black hole, set its speed, point at any planet, moon or star and click to throw it. What happens next is Universe Sandbox's own physics, rebuilt in Rust.",
-        "Bodies cut into each other and merge, throw off glowing fragments and gas, melt, and are pulled apart by tides. The hit planet keeps Sandbox Engine's own ground with Universe Sandbox's craters, lava, seas and heat glow on it, and the craters really sink into the ground you stand on.",
-        "Thrown stars light everything round them, a supernova's light lasts for weeks, and a black hole bends the picture round it and tears a planet apart before it arrives. Up to four collisions at once, at any time speed; Reset puts everything back.",
-        "Fixed: in autumn, winter and spring the far trees' leaves kept re-arranging by themselves while you stood still."
+        "added universe sandbox physics + throw feature"
       ]},
       { version: "1.4.1", date: "2026-12-04", notes: [
         "Omni-Man mod: flying up with his arm out, he now points where he is going. Climbing steeply he raises his arm over his head, and he used to fly lying level with his head to one side; now his head and fist lead the way.",
