@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.4.1",
-    released: "2026-12-04",
+    version: "1.5.0",
+    released: "2026-12-07",
     pitch: "SpaceEngine rewritten from the ground up in Rust: start on Earth's ground with Garry's Mod-style props, physics and weapons, skate it as a Skate 3 skater, board Elite Dangerous's Sidewinder, then fly off to the whole universe.",
     accent: "#8b6cff",
-    unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts or Frontier Developments. You need your own copy of SpaceEngine to play.",
+    unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts, Frontier Developments or Giant Army. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.4.1/Sandbox-Engine-1.4.1-windows.zip", label: "Sandbox-Engine-1.4.1-windows.zip", size: "823.7 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.5.0/Sandbox-Engine-1.5.0-windows.zip", label: "Sandbox-Engine-1.5.0-windows.zip", size: "916.3 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -198,9 +198,15 @@ window.MODS = [
       { image: "games/sandbox-engine/media/city-lights.jpg",       caption: "City lights on the night side" }
     ],
 
-    credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player.",
+    credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player. The collisions' physics is a port of Universe Sandbox's, and their textures, meshes and sounds are from Universe Sandbox by Giant Army.",
 
     changelog: [
+      { version: "1.5.0", date: "2026-12-07", notes: [
+        "New: Universe Sandbox's collisions. In free flight (V) a Universe Sandbox button opens a small panel: pick a rock (10 km up to Earth's size, in rock, iron or ice), a star, a white dwarf, a neutron star or a black hole, set its speed, point at any planet, moon or star and click to throw it. What happens next is Universe Sandbox's own physics, rebuilt in Rust.",
+        "Bodies cut into each other and merge, throw off glowing fragments and gas, melt, and are pulled apart by tides. The hit planet keeps Sandbox Engine's own ground with Universe Sandbox's craters, lava, seas and heat glow on it, and the craters really sink into the ground you stand on.",
+        "Thrown stars light everything round them, a supernova's light lasts for weeks, and a black hole bends the picture round it and tears a planet apart before it arrives. Up to four collisions at once, at any time speed; Reset puts everything back.",
+        "Fixed: in autumn, winter and spring the far trees' leaves kept re-arranging by themselves while you stood still."
+      ]},
       { version: "1.4.1", date: "2026-12-04", notes: [
         "Omni-Man mod: flying up with his arm out, he now points where he is going. Climbing steeply he raises his arm over his head, and he used to fly lying level with his head to one side; now his head and fist lead the way.",
         "Omni-Man mod: his arm only comes out past 31 km/s, a little over the speed limit in air (so in air it takes a boost stack). Under that his arms stay back by his sides at any speed or climb."
