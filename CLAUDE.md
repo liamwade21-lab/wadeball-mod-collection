@@ -43,7 +43,9 @@ public repo liamwade21-lab/wadeball-mod-collection; pushing to `main` publishes 
   and since 1.2.0 Electronic Arts (Skate 3's skater, animations, data and sounds) and the Skate 3 Rust Engine (SK8-ENGINE,
   GPL-3.0, whose code made Sandbox Engine GPL-3.0), and since 1.3.0 Frontier Developments (Elite Dangerous: the Sidewinder
   mod's model, cockpit, animations, screens and sounds; Liam's decision, with the takedown risk stated) and Ruffle (the
-  open-source Flash player that runs Elite's cockpit screens).
+  open-source Flash player that runs Elite's cockpit screens), and since 1.5.0 Giant Army (Universe Sandbox: the
+  collisions' physics is a port of it, and its textures, meshes and sounds ship with the game; Liam's decision of
+  2026-12-05).
 
 - `games/blocksworld/play/community/` (about 145 MB, 22,400 small files) is the game's community worlds
   and models: every one players published on the fan server, copied from the archive on this PC by the same

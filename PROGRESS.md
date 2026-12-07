@@ -1,6 +1,15 @@
 # Progress
 
-## Now (2026-12-04)
+## Now (2026-12-07)
+- Pushed 2026-12-07 (Liam asked for it: "commit to github and upload to my wadeballs mod collection"): Sandbox Engine
+  1.5.0. The entry in `data/mods.js` points at the GitHub Release v1.5.0 zip (916.3 MB) with the new version, date and
+  changelog (new: Universe Sandbox's collisions, thrown from a "Universe Sandbox" button in free flight; fixed: the far
+  trees' leaves re-arranging by themselves). The credits and the unofficial note now name Giant Army (the collisions'
+  physics is a port of Universe Sandbox's, and its textures, meshes and sounds ship with the game: Liam's decision of
+  2026-12-05). The pitch, the nine feature cards and the pictures were not changed: none of them mentions the
+  collisions yet.
+
+## Earlier (2026-12-04)
 - Pushed 2026-12-04 (Liam asked for it: "Yes, ship 1.4.1"): Sandbox Engine 1.4.1. The entry in `data/mods.js` points
   at the GitHub Release v1.4.1 zip (823.7 MB) with the new version, date and changelog (the Omni-Man mod: flying up
   with his arm out he points where he goes; his arm only comes out past 31 km/s). Nothing else on the page changed.
