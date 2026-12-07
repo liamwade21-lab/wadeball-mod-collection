@@ -8,6 +8,10 @@
   physics is a port of Universe Sandbox's, and its textures, meshes and sounds ship with the game: Liam's decision of
   2026-12-05). The pitch, the nine feature cards and the pictures were not changed: none of them mentions the
   collisions yet.
+- Pushed later on 2026-12-07 (Liam: "edit the change log on the wadeball site for version 1.5.0 to just say \"added
+  universe sandbox physics + throw feature\""): the 1.5.0 changelog is now that one line, in his wording (the four
+  longer notes and the tree fix's line are gone). No entry was added for the Omni-Man lock-on fix that followed (his
+  "no need to add a change log for this patch").
 
 ## Earlier (2026-12-04)
 - Pushed 2026-12-04 (Liam asked for it: "Yes, ship 1.4.1"): Sandbox Engine 1.4.1. The entry in `data/mods.js` points
