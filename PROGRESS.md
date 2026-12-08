@@ -12,6 +12,10 @@
   universe sandbox physics + throw feature\""): the 1.5.0 changelog is now that one line, in his wording (the four
   longer notes and the tree fix's line are gone). No entry was added for the Omni-Man lock-on fix that followed (his
   "no need to add a change log for this patch").
+- Pushed later again on 2026-12-07 (Liam's "Yes" to "pushed to GitHub and released as 1.5.1 on the Wadeball site"):
+  Sandbox Engine 1.5.1. The entry points at the GitHub Release v1.5.1 zip (916.3 MB), and its changelog has one new
+  line in the 1.5.0 line's style: "you can now land on the planets you throw (they have real ground)". The lock-on
+  fix is in that zip too and still has no line here, as he said.
 
 ## Earlier (2026-12-04)
 - Pushed 2026-12-04 (Liam asked for it: "Yes, ship 1.4.1"): Sandbox Engine 1.4.1. The entry in `data/mods.js` points
