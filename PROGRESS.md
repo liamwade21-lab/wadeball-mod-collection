@@ -1,6 +1,14 @@
 # Progress
 
-## Now (2026-12-22)
+## Now (2026-12-22) Sandbox Engine 1.7.0
+
+* The game listing points to the Windows ZIP on GitHub Releases (916.8 MB).
+  The changelog covers G, surface and space flight, gas detail and the crater fix.
+* The public download matches the tested ZIP and GitHub's SHA256. Checked the home card,
+  both download links and all 14 gallery images locally. Other listings are unchanged.
+* No known blocker. Check the live listing and both buttons after Pages deploys. See AGENTS.md.
+
+## Earlier (2026-12-22)
 
 * Sandbox Engine 1.6.1 uses the verified Windows ZIP on GitHub Releases (916.7 MB).
   Its gallery shows a lake on a generated planet. Older changelog entries are intact.
