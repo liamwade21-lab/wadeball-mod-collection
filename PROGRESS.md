@@ -1,6 +1,14 @@
 # Progress
 
-## Now (2026-12-22) Sandbox Engine 1.7.0
+## Now (2026-12-22) Sandbox Engine 1.7.1
+
+* The Sandbox Engine listing links to the 916.8 MB Windows ZIP. The changelog covers Earth at
+  night, dusk on alien worlds, building around lava and smoother arrivals at large cities.
+* The public download matches the tested ZIP and GitHub's SHA256. The home card, both buttons,
+  14 gallery images and mobile layout passed local checks. Other listings are unchanged.
+* No known blocker. Check the public page and both links after Pages deploys. See AGENTS.md.
+
+## Earlier (2026-12-22) Sandbox Engine 1.7.0
 
 * The game listing points to the Windows ZIP on GitHub Releases (916.8 MB).
   The changelog covers G, surface and space flight, gas detail and the crater fix.
