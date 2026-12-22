@@ -1,6 +1,13 @@
 # Progress
 
-## Now (2026-12-21)
+## Now (2026-12-22)
+
+* Sandbox Engine 1.6.1 uses the verified Windows ZIP on GitHub Releases (916.7 MB).
+  Its gallery shows a lake on a generated planet. Older changelog entries are intact.
+* Checked the home card, both download links, the gallery and both recent changelogs locally.
+  No known issue. Verify the public version after each Pages deployment. See AGENTS.md.
+
+## Earlier (2026-12-21)
 
 * Sandbox Engine 1.6.0 points to the Windows ZIP on GitHub Releases (916.7 MB).
   The release adds animated lava on Io, smoother clouds, better weather, faster star flight
