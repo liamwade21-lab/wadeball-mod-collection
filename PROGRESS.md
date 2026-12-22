@@ -1,6 +1,16 @@
 # Progress
 
-## Now (2026-12-07)
+## Now (2026-12-21)
+
+* Sandbox Engine 1.6.0 points to the Windows ZIP on GitHub Releases (916.7 MB).
+  The release adds animated lava on Io, smoother clouds, better weather, faster star flight
+  and recovery for graphics memory errors. Both download buttons use the same file.
+* Checked the home card, listing, prior changelog, all 14 images and the public ZIP.
+  The GitHub digest matches the tested build. The rest of the catalog is unchanged.
+* After a main branch update, check the Pages deployment and public download link.
+  Build, preview and publishing instructions are in AGENTS.md.
+
+## Earlier (2026-12-07)
 - Pushed 2026-12-07 (Liam asked for it: "commit to github and upload to my wadeballs mod collection"): Sandbox Engine
   1.5.0. The entry in `data/mods.js` points at the GitHub Release v1.5.0 zip (916.3 MB) with the new version, date and
   changelog (new: Universe Sandbox's collisions, thrown from a "Universe Sandbox" button in free flight; fixed: the far

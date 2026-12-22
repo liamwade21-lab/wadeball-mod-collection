@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.5.1",
-    released: "2026-12-07",
+    version: "1.6.0",
+    released: "2026-12-21",
     pitch: "SpaceEngine rewritten from the ground up in Rust: start on Earth's ground with Garry's Mod-style props, physics and weapons, skate it as a Skate 3 skater, board Elite Dangerous's Sidewinder, then fly off to the whole universe.",
     accent: "#8b6cff",
     unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts, Frontier Developments or Giant Army. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.5.1/Sandbox-Engine-1.5.1-windows.zip", label: "Sandbox-Engine-1.5.1-windows.zip", size: "916.3 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.6.0/Sandbox-Engine-1.6.0-windows.zip", label: "Sandbox-Engine-1.6.0-windows.zip", size: "916.7 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -201,6 +201,13 @@ window.MODS = [
     credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player. The collisions' physics is a port of Universe Sandbox's, and their textures, meshes and sounds are from Universe Sandbox by Giant Army.",
 
     changelog: [
+      { version: "1.6.0", date: "2026-12-21", notes: [
+        "Clouds change smoothly as you fly down from orbit. The Sun no longer shines through thick gas giant clouds.",
+        "Rain splashes on the ground and ripples on water. Storms have branching lightning, and fog follows the terrain.",
+        "Io now has bubbling lava lakes with moving crust and glowing spray.",
+        "Faster flight through star fields, sharper planets at native resolution on High and Ultra, and lower video memory use at startup.",
+        "If the game closes during startup, try running spaceengine-rs.exe --safe-gpu."
+      ]},
       { version: "1.5.1", date: "2026-12-07", notes: [
         "you can now land on the planets you throw (they have real ground)"
       ]},
