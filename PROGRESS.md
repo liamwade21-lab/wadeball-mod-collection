@@ -1,6 +1,13 @@
 # Progress
 
-## Now (2026-12-23) Sandbox Engine 1.8.0
+## Now (2026-12-23) Sandbox Engine 1.8.1
+
+* Both download buttons point to the 918.8 MB Windows ZIP with the snow fix.
+  The public ZIP matched the release checksum and all 2,300 files passed verification.
+* The home card, changelog, gallery and buttons passed local desktop and mobile checks.
+  The four other listings are unchanged. No known blocker. Verify the live links after deployment.
+
+## Earlier (2026-12-23) Sandbox Engine 1.8.0
 
 * Both download buttons link to the 918.8 MB Windows ZIP. The new gallery photo shows tracks
   on Earth. The changelog covers snow, the bundled mods and weather sounds.
