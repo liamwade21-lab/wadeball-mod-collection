@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.7.1",
-    released: "2026-12-22",
+    version: "1.8.0",
+    released: "2026-12-23",
     pitch: "SpaceEngine rewritten from the ground up in Rust: start on Earth's ground with Garry's Mod-style props, physics and weapons, skate it as a Skate 3 skater, board Elite Dangerous's Sidewinder, then fly off to the whole universe.",
     accent: "#8b6cff",
     unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts, Frontier Developments or Giant Army. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.7.1/Sandbox-Engine-1.7.1-windows.zip", label: "Sandbox-Engine-1.7.1-windows.zip", size: "916.8 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.8.0/Sandbox-Engine-1.8.0-windows.zip", label: "Sandbox-Engine-1.8.0-windows.zip", size: "918.8 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -176,13 +176,14 @@ window.MODS = [
       { title: "Elite's Sidewinder mod", text: "Spawn Elite Dangerous's starter ship, climb in and fly it by Elite's own rules: flight assist, boost, supercruise and hyperspace jumps between stars, with Elite's cockpit, screens and sounds." },
       { title: "Rewritten in Rust", text: "A ground-up rewrite of SpaceEngine in the Rust programming language." },
       { title: "The whole universe", text: "Fly from a planet's surface out past moons, stars and nebulae to whole galaxies." },
-      { title: "Volumetric clouds", text: "Real 3D clouds and nebulae you can fly into, through and above." },
+      { title: "Clouds and weather", text: "Fly through 3D clouds and nebulae. Hear rain hit the ground and distant thunder roll in after a flash." },
       { title: "Alien civilizations", text: "Inhabited worlds: city lights from orbit and alien megacities down on the surface." },
-      { title: "Mods built in", text: "Comes with mods added on top of the original SpaceEngine experience." },
+      { title: "Tracks in the snow", text: "Leave boot prints, carve a trail on a skateboard or land the Sidewinder in fresh snow. Snowfall slowly fills the marks." },
       { title: "Open source", text: "Free software under the GNU GPL v3.0: the full source code is free to read, learn from, change and build on." }
     ],
 
     gallery: [
+      { image: "games/sandbox-engine/media/snow.jpg",              caption: "Boot prints, wheel tracks and prop marks beside the Sidewinder in Antarctica" },
       { image: "games/sandbox-engine/media/sandbox.jpg",           caption: "The sandbox: a gravity gun and props on Earth's ground" },
       { image: "games/sandbox-engine/media/skate3.jpg",            caption: "The Skate 3 physics mod: a clean ollie in New Zealand" },
       { image: "games/sandbox-engine/media/sidewinder.jpg",        caption: "The Sidewinder mod: Elite Dangerous's starter ship parked in a field" },
@@ -202,6 +203,14 @@ window.MODS = [
     credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player. The collisions' physics is a port of Universe Sandbox's, and their textures, meshes and sounds are from Universe Sandbox by Giant Army.",
 
     changelog: [
+      { version: "1.8.0", date: "2026-12-23", notes: [
+        "Snow on catalog and procedural worlds gains detail as you get closer. Walk, sprint or jump to leave boot prints and hear the snow crunch. Fresh snowfall slowly fills the tracks.",
+        "Garry's Mod props press into the snow where they touch it. Drop a chair and lift it with the physics gun to see the four marks. Loose props slow down as they slide or roll.",
+        "The Skate 3 mod leaves wheel tracks, shoe prints and a wider groove when you brake. Jump the board to leave a gap in the trail.",
+        "The Viltrumite leaves footprints and kicks up powder on takeoff, landing and ground strikes. The Sidewinder leaves separate landing pad marks or skids on its belly with the gear up.",
+        "Weather has local sound. Distant thunder arrives after the flash and echoes off terrain and buildings. Adjust wind and precipitation separately from thunder in Settings > Sound.",
+        "The modding guide now recommends snow physics for mods that touch the ground. It includes examples from all three mods shipped with the game."
+      ]},
       { version: "1.7.1", date: "2026-12-22", notes: [
         "Approaching big cities is smoother, especially on interstellar worlds. The game loads local tree textures in small batches and reuses city graphics buffers.",
         "Earth's cities stay visible under moonlight and are easier to see from orbit.",

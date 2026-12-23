@@ -1,6 +1,15 @@
 # Progress
 
-## Now (2026-12-22) Sandbox Engine 1.7.1
+## Now (2026-12-23) Sandbox Engine 1.8.0
+
+* Both download buttons link to the 918.8 MB Windows ZIP. The new gallery photo shows tracks
+  on Earth. The changelog covers snow, the bundled mods and weather sounds.
+* The public download matched GitHub's SHA256 and all 2,300 files passed verification.
+  The home card, 15 images and both buttons passed local desktop and mobile checks.
+  The four other listings are unchanged.
+* No known blocker. Check the public page and download links after Pages deploys.
+
+## Earlier (2026-12-22) Sandbox Engine 1.7.1
 
 * The Sandbox Engine listing links to the 916.8 MB Windows ZIP. The changelog covers Earth at
   night, dusk on alien worlds, building around lava and smoother arrivals at large cities.
