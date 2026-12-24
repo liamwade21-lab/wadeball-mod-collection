@@ -1,6 +1,15 @@
 # Progress
 
-## Now (2026-12-23) Sandbox Engine 1.8.1
+## Now (2026-12-24) Sandbox Engine 1.9.0
+
+* Both download buttons point to the 919.4 MB Windows ZIP. Its public
+  checksum matches GitHub and all 2,308 entries passed verification.
+* Added controls for swimming, the three fixes and new screenshots of surf,
+  sunlight and clouds. The 18 images, home card, detail page and two buttons
+  passed local desktop and mobile checks. Other listings are unchanged.
+* No known blocker. Check the public page and download after Pages deploys.
+
+## Earlier (2026-12-23) Sandbox Engine 1.8.1
 
 * Both download buttons point to the 918.8 MB Windows ZIP with the snow fix.
   The public ZIP matched the release checksum and all 2,300 files passed verification.

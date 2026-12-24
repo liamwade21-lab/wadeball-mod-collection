@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.8.1",
-    released: "2026-12-23",
-    pitch: "SpaceEngine rewritten from the ground up in Rust: start on Earth's ground with Garry's Mod-style props, physics and weapons, skate it as a Skate 3 skater, board Elite Dangerous's Sidewinder, then fly off to the whole universe.",
+    version: "1.9.0",
+    released: "2026-12-24",
+    pitch: "Walk into the surf on Earth, swim in alien seas and fly from the beach to another star. A Rust rewrite of SpaceEngine with sandbox physics, Skate 3 and the Sidewinder.",
     accent: "#8b6cff",
     unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts, Frontier Developments or Giant Army. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.8.1/Sandbox-Engine-1.8.1-windows.zip", label: "Sandbox-Engine-1.8.1-windows.zip", size: "918.8 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.9.0/Sandbox-Engine-1.9.0-windows.zip", label: "Sandbox-Engine-1.9.0-windows.zip", size: "919.4 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -172,6 +172,9 @@ window.MODS = [
 
     features: [
       { title: "A sandbox on Earth", text: "Start on foot on Earth's real ground, with Garry's Mod's movement, spawn menu, props, physics, weapons and sounds. Press V to fly." },
+      { title: "Planetary oceans", text: "Watch the tide close a land bridge or uncover a beach. The Ocean tab shows what the liquid is made of and when the tide will turn." },
+      { title: "Swimming and diving", text: "Wade in, swim out and listen as the waves fade underwater. Hold Ctrl to dive, Space to rise and Shift to swim faster." },
+      { title: "Wakes and splashes", text: "Drop a prop into the sea or skim the waves at speed. Watch objects float or sink and send ripples across the surface." },
       { title: "Skate 3 physics mod", text: "Play as Skate 3's skater anywhere on the planet: the Skate 3 Rust Engine's own physics, flick-it tricks, camera and scoring, with Skate 3's sounds. Gamepad or keyboard and mouse." },
       { title: "Elite's Sidewinder mod", text: "Spawn Elite Dangerous's starter ship, climb in and fly it by Elite's own rules: flight assist, boost, supercruise and hyperspace jumps between stars, with Elite's cockpit, screens and sounds." },
       { title: "Rewritten in Rust", text: "A ground-up rewrite of SpaceEngine in the Rust programming language." },
@@ -183,6 +186,9 @@ window.MODS = [
     ],
 
     gallery: [
+      { image: "games/sandbox-engine/media/ocean-surf.jpg", caption: "Breaking waves on a sandy beach in the Seychelles" },
+      { image: "games/sandbox-engine/media/ocean-sunset.jpg", caption: "Low sun over the Indian Ocean" },
+      { image: "games/sandbox-engine/media/earth-clouds.jpg", caption: "Clouds over southeastern Australia from 3,700 km above Earth" },
       { image: "games/sandbox-engine/media/snow.jpg",              caption: "Boot prints, wheel tracks and prop marks beside the Sidewinder in Antarctica" },
       { image: "games/sandbox-engine/media/sandbox.jpg",           caption: "The sandbox: a gravity gun and props on Earth's ground" },
       { image: "games/sandbox-engine/media/skate3.jpg",            caption: "The Skate 3 physics mod: a clean ollie in New Zealand" },
@@ -203,6 +209,11 @@ window.MODS = [
     credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player. The collisions' physics is a port of Universe Sandbox's, and their textures, meshes and sounds are from Universe Sandbox by Giant Army.",
 
     changelog: [
+      { version: "1.9.0", date: "2026-12-24", notes: [
+        "Oceans respond to wind, gravity, weather and tides. Swim through breaking waves, listen to the surf and dive beneath the surface.",
+        "White foam stays with the waves as you approach the shore. Clouds stay visible as you pull away from a planet.",
+        "Lava animates where the original terrain showed it. The extra lava on temperate and cold worlds is gone. Io keeps its mapped lakes."
+      ]},
       { version: "1.8.1", date: "2026-12-23", notes: [
         "Snow stays on the ground as you fly into a storm, climb above it or return to the surface. This fixes the patch of snow that used to follow the camera on both catalog and procedural worlds.",
         "You can see the texture of snowdrifts from the air. Warmer lowlands stay clear, and icy moons keep their craters and fractures."
