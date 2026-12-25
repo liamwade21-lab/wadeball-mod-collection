@@ -1,6 +1,14 @@
 # Progress
 
-## Now (2026-12-24) Sandbox Engine 1.9.0
+## Now (2026-12-25) Sandbox Engine 1.10.0
+
+* Both buttons link to the 919.6 MB Windows ZIP. The public checksum and
+  all 2,312 files matched the release. Added three Viltrumite screenshots,
+  three features and the changelog. The other four listings are unchanged.
+* The home card, 21 images, new previews and buttons passed local desktop
+  and mobile checks. No known blocker. Check the public links after deployment.
+
+## Earlier (2026-12-24) Sandbox Engine 1.9.0
 
 * Both download buttons point to the 919.4 MB Windows ZIP. Its public
   checksum matches GitHub and all 2,308 entries passed verification.

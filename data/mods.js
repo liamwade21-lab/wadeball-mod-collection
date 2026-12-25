@@ -152,15 +152,15 @@ window.MODS = [
     name: "Sandbox Engine",
     game: "SpaceEngine",                  // the game it's built on (you need to own it)
     label: "Open-source game",            // optional: replaces the "<game> mod" tag
-    version: "1.9.0",
-    released: "2026-12-24",
-    pitch: "Walk into the surf on Earth, swim in alien seas and fly from the beach to another star. A Rust rewrite of SpaceEngine with sandbox physics, Skate 3 and the Sidewinder.",
+    version: "1.10.0",
+    released: "2026-12-25",
+    pitch: "Break the sound barrier, skim an alien sea or fly to another star. Sandbox Engine rebuilds SpaceEngine in Rust with sandbox physics, Viltrumite powers, Skate 3 and the Sidewinder.",
     accent: "#8b6cff",
     unofficial: "Unofficial fan project. Not affiliated with or endorsed by SpaceEngine or Cosmographic Software, Valve, Electronic Arts, Frontier Developments or Giant Army. You need your own copy of SpaceEngine to play.",
     cover: "games/sandbox-engine/media/cover.jpg",
 
     // The playable build is a GitHub Release zip (the exe plus its assets folder)
-    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.9.0/Sandbox-Engine-1.9.0-windows.zip", label: "Sandbox-Engine-1.9.0-windows.zip", size: "919.4 MB" },
+    download: { url: "https://github.com/liamwade21-lab/Sandbox-Engine/releases/download/v1.10.0/Sandbox-Engine-1.10.0-windows.zip", label: "Sandbox-Engine-1.10.0-windows.zip", size: "919.6 MB" },
     source: "https://github.com/liamwade21-lab/Sandbox-Engine",   // optional: "Source code" button
 
     requirements: [
@@ -172,6 +172,9 @@ window.MODS = [
 
     features: [
       { title: "A sandbox on Earth", text: "Start on foot on Earth's real ground, with Garry's Mod's movement, spawn menu, props, physics, weapons and sounds. Press V to fly." },
+      { title: "Viltrumite powers", text: "Open Mods and choose Viltrumite powers. Break the sound barrier, leave twin vapor trails and watch the air glow as you pick up speed." },
+      { title: "Ground strikes", text: "Punch a crater into the ground. Rock and dust fly out, trees bend and nearby windows can shatter." },
+      { title: "Flight sounds", text: "Hear the wind build with speed and the boom echo away. Skim the sea to hear the spray, then climb until it fades." },
       { title: "Planetary oceans", text: "Watch the tide close a land bridge or uncover a beach. The Ocean tab shows what the liquid is made of and when the tide will turn." },
       { title: "Swimming and diving", text: "Wade in, swim out and listen as the waves fade underwater. Hold Ctrl to dive, Space to rise and Shift to swim faster." },
       { title: "Wakes and splashes", text: "Drop a prop into the sea or skim the waves at speed. Watch objects float or sink and send ripples across the surface." },
@@ -186,6 +189,9 @@ window.MODS = [
     ],
 
     gallery: [
+      { image: "games/sandbox-engine/media/viltrumite-fire.jpg", caption: "Reentry fire over the Alps at dusk" },
+      { image: "games/sandbox-engine/media/viltrumite-boom.jpg", caption: "Breaking the sound barrier over the Indian Ocean" },
+      { image: "games/sandbox-engine/media/viltrumite-crater.jpg", caption: "Dust clearing after a ground strike in Kansas" },
       { image: "games/sandbox-engine/media/ocean-surf.jpg", caption: "Breaking waves on a sandy beach in the Seychelles" },
       { image: "games/sandbox-engine/media/ocean-sunset.jpg", caption: "Low sun over the Indian Ocean" },
       { image: "games/sandbox-engine/media/earth-clouds.jpg", caption: "Clouds over southeastern Australia from 3,700 km above Earth" },
@@ -209,6 +215,12 @@ window.MODS = [
     credits: "Props, weapons and sounds from Garry's Mod and Half-Life 2 by Valve, and the Omni-Man mod's walk and run animations from Garry's Mod. Trees, cars and street props from Megaton Rainfall by Pentadimensional Games. Flying, punching and landing sounds and animations for the Omni-Man mod from the GTA V mod \"Superman V2.2\" by JulioNIB (NIB Mods). The Skate 3 skater, animations, data and sounds from Skate 3 by Electronic Arts; the Skate 3 physics mod is built on the Skate 3 Rust Engine (SK8-ENGINE, GPL-3.0), building on dumbad's and Chasm's Skate 3 research. The Sidewinder's model, cockpit, animations, screens and sounds from Elite Dangerous by Frontier Developments; its cockpit screens are run by Ruffle, the open-source Flash player. The collisions' physics is a port of Universe Sandbox's, and their textures, meshes and sounds are from Universe Sandbox by Giant Army.",
 
     changelog: [
+      { version: "1.10.0", date: "2026-12-25", notes: [
+        "The Viltrumite update adds visible shock waves, vapor trails, reentry fire and a subtle warp effect past light speed.",
+        "Hard landings and ground strikes leave craters. Dust takes on the color of the ground, and blasts can scatter rock, bend trees and break windows.",
+        "Wind, sonic booms and impacts respond to your surroundings. Ocean noise fades with altitude and speed.",
+        "Small turns feel steadier, the camera pulls back during reentry and holding S keeps you in the flying pose until you hover."
+      ]},
       { version: "1.9.0", date: "2026-12-24", notes: [
         "Oceans respond to wind, gravity, weather and tides. Swim through breaking waves, listen to the surf and dive beneath the surface.",
         "White foam stays with the waves as you approach the shore. Clouds stay visible as you pull away from a planet.",
